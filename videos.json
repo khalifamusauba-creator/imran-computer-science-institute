@@ -1,0 +1,395 @@
+{
+  "instructions": "Saka YouTube video IDs ko videos array. Ana karɓar youtube.com/watch?v=ID, youtu.be/ID ko YouTube Shorts links.",
+  "courses": [
+    {
+      "id": "computer-fundamentals",
+      "name": "Computer Fundamentals",
+      "videos": [
+        {
+          "title": "Bidiyo na 1: Gabatarwa ga Kwamfuta",
+          "description": "Koyi muhimman abubuwan da suka shafi kwamfuta da yadda ake amfani da ita.",
+          "url": "https://youtu.be/WGR0AFFaxwE",
+          "credit": "Third-party YouTube content"
+        },
+        {
+          "title": "Jerin Darussa: Koyon Computer Fundamentals",
+          "description": "Wannan playlist ya ƙunshi jerin bidiyoyi domin koyon tushen ilimin kwamfuta a matakai.",
+          "url": "https://www.youtube.com/playlist?list=PLeH4ngtDM7eE-1_mdWuXWyZrI_FMHnyJ0",
+          "credit": "Third-party YouTube playlist"
+        },
+        {
+          "title": "Bidiyo na 2: Koyon Muhimman Abubuwan Kwamfuta",
+          "description": "Ƙarin koyarwa kan ilimin kwamfuta da amfani da na'urorinta.",
+          "url": "https://youtu.be/qfUZBKDh9BY",
+          "credit": "Third-party YouTube content"
+        },
+        {
+          "title": "Bidiyo na 3: Fahimtar Aikin Kwamfuta",
+          "description": "Kalli wannan bidiyo domin ƙara fahimtar yadda kwamfuta da muhimman sassan aikinta suke.",
+          "url": "https://youtu.be/eEo_aacpwCw",
+          "credit": "Third-party YouTube content"
+        },
+        {
+          "title": "Bidiyo na 4: Koyon Amfani da Kwamfuta",
+          "description": "Darasi na ƙarin fahimta game da amfani da kwamfuta a karatu da ayyukan yau da kullum.",
+          "url": "https://youtu.be/rtnPIb6Dszk",
+          "credit": "Third-party YouTube content"
+        },
+        {
+          "title": "Jerin Darussa: Computer Fundamentals",
+          "description": "Wannan jerin bidiyoyi na taimakawa wajen koyon muhimman ilimin kwamfuta daga tushe.",
+          "url": "https://www.youtube.com/playlist?list=PLVbRFL6i5RVJIy_M1NKgMoVpDNXiKzDaQ",
+          "credit": "Third-party YouTube playlist"
+        },
+        {
+          "title": "Bidiyo na 5: Ƙarin Darasi kan Computer Fundamentals",
+          "description": "Ƙarin bayani da atisaye domin ƙarfafa ilimin kwamfuta.",
+          "url": "https://youtu.be/pLnN3ooJcqw",
+          "credit": "Third-party YouTube content"
+        }
+      ]
+    },
+    {
+      "id": "html-css",
+      "name": "HTML & CSS",
+      "videos": [
+        {
+          "title": "Darasi na 1: Gabatarwa ga HTML da CSS",
+          "description": "Koyi menene HTML da CSS da yadda ake amfani da su wajen gina shafin yanar gizo.",
+          "url": "https://youtu.be/qz0aGYrrlhU",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Jerin Darussa: Koyon HTML da CSS",
+          "description": "Wannan playlist ya ƙunshi darussa a matakai domin koyon HTML da CSS daga tushe.",
+          "url": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9ivBf_eKCPIAYXWzLlPAm6G",
+          "credit": "Third-party YouTube playlist"
+        },
+        {
+          "title": "Darasi na 2: Ƙarin Koyon HTML da CSS",
+          "description": "Ci gaba da koyon yadda ake tsara shafukan yanar gizo ta amfani da HTML da CSS.",
+          "url": "https://youtu.be/X4sClFRMJ00",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 3: Aiki da HTML da CSS",
+          "description": "Kalli wannan bidiyo domin ƙara fahimtar yadda ake amfani da HTML da CSS wajen tsara website.",
+          "url": "https://youtu.be/cZHp-Oozg6I",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Jerin Darussa: Ayyukan HTML da CSS",
+          "description": "Wannan jerin bidiyoyi na taimakawa wajen ƙara ƙwarewa a HTML da CSS ta hanyar darussa masu jere.",
+          "url": "https://www.youtube.com/playlist?list=PL4-IK0AVhVjOJs_UjdQeyEZ_cmEV3uJvx",
+          "credit": "Third-party YouTube playlist"
+        },
+        {
+          "title": "Darasi na 4: Ƙirƙirar Shafin Yanar Gizo",
+          "description": "Koyi ƙarin dabaru kan gina da tsara shafin yanar gizo ta amfani da HTML da CSS.",
+          "url": "https://youtu.be/salY_Sm6mv4",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 5: Aiwatar da HTML da CSS",
+          "description": "Ƙarin darasi domin ƙarfafa fahimtarka da iya amfani da HTML da CSS a aikace.",
+          "url": "https://youtu.be/FQdaUv95mR8",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        }
+      ]
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "videos": [
+        {
+          "title": "Darasi na 1: Gabatarwa ga JavaScript",
+          "description": "Koyi menene JavaScript da yadda yake taimakawa wajen sa shafukan yanar gizo su zama masu mu'amala.",
+          "url": "https://youtu.be/PkZNo7MFNFg",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 2: Koyon JavaScript daga tushe",
+          "description": "Ci gaba da koyon muhimman abubuwan JavaScript da yadda ake rubuta code.",
+          "url": "https://youtu.be/Ihy0QziLDf0",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 3: JavaScript Fundamentals",
+          "description": "Koyi muhimman ginshiƙan harshen JavaScript tare da misalai.",
+          "url": "https://youtu.be/EerdGm-ehJQ",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 4: Aiki da JavaScript",
+          "description": "Kalli wannan bidiyo domin ƙara fahimtar yadda ake amfani da JavaScript a aikace.",
+          "url": "https://youtu.be/c-I5S_zTwAc",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 5: Koyon JavaScript a aikace",
+          "description": "Ƙarin koyarwa da misalai domin ƙarfafa ƙwarewarka a JavaScript.",
+          "url": "https://youtu.be/W6NZfCO5SIk",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        }
+      ]
+    },
+    {
+      "id": "python-programming",
+      "name": "Python Programming",
+      "videos": [
+        {
+          "title": "Darasi na 1: Gabatarwa ga Python",
+          "description": "Koyi menene Python da yadda ake amfani da shi wajen rubuta shirye-shiryen kwamfuta.",
+          "url": "https://youtube.com/shorts/AZ0M2s-dX4c",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 2: Koyon Python",
+          "description": "Ƙarin bayani da misalai domin fara koyon harshen Python.",
+          "url": "https://youtube.com/shorts/nluUYtejoIE",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 3: Python a aikace",
+          "description": "Kalli wannan bidiyo domin ƙara fahimtar amfani da Python.",
+          "url": "https://youtube.com/shorts/GfWRxr1OBm4",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 4: Ƙarin koyon Python",
+          "description": "Ci gaba da koyon Python ta hanyar misalai masu sauƙi.",
+          "url": "https://youtube.com/shorts/80yIVH2aOy0",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 5: Python Programming cikakke",
+          "description": "Koyi muhimman abubuwan Python ta wannan cikakken darasi.",
+          "url": "https://youtu.be/kqtD5dpn9C8",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        }
+      ]
+    },
+    {
+      "id": "web-development",
+      "name": "Web Development",
+      "videos": [
+        {
+          "title": "Darasi na 1: Gabatarwa ga Web Development",
+          "description": "Koyi muhimman abubuwan gina shafin yanar gizo da yadda ake fara aikin Web Development.",
+          "url": "https://youtu.be/prLv5uwUtuY",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Jerin Darussa: Koyon Web Development",
+          "description": "Wannan playlist ya ƙunshi darussa masu jere domin koyon Web Development.",
+          "url": "https://youtube.com/playlist?list=PLoYCgNOIyGAB_8_iq1cL8MVeun7cB6eNc",
+          "credit": "Third-party YouTube playlist; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 2: Ƙarin Koyon Web Development",
+          "description": "Ci gaba da fahimtar yadda ake gina shafukan yanar gizo.",
+          "url": "https://youtu.be/erEgovG9WBs",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 3: Gina Shafin Yanar Gizo",
+          "description": "Kalli wannan bidiyo domin koyon ƙarin dabarun gina website.",
+          "url": "https://youtu.be/ysEN5RaKOlA",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 4: Aiki da Web Development",
+          "description": "Ƙarin koyarwa domin ƙarfafa fahimtarka a gina shafukan yanar gizo.",
+          "url": "https://youtu.be/GxmfcnU3feo",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        }
+      ]
+    },
+    {
+      "id": "database-backend",
+      "name": "Database & Backend",
+      "videos": [
+        {
+          "title": "Darasi na 1: Database & Backend",
+          "description": "Kalli wannan bidiyo domin koyon muhimman abubuwan Database da Backend.",
+          "url": "https://youtu.be/F7Vwp2Xo5Do",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 2: Database & Backend",
+          "description": "Ci gaba da fahimtar yadda ake adanawa da sarrafa bayanai a manhajoji.",
+          "url": "https://youtu.be/pEzrn6PIxRo",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 3: Database & Backend",
+          "description": "Ƙarin koyarwa kan database da yadda yake aiki tare da manhaja.",
+          "url": "https://youtu.be/NzEYYemQ3_8",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 4: Database & Backend",
+          "description": "Koyi ƙarin dabaru da ake amfani da su wajen gina backend.",
+          "url": "https://youtu.be/OeEHJgzqS1k",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 5: Database & Backend",
+          "description": "Ƙarfafa fahimtarka kan Database & Backend ta wannan darasi.",
+          "url": "https://youtu.be/gOghS3BmaxI",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        }
+      ]
+    },
+    {
+      "id": "artificial-intelligence",
+      "name": "Artificial Intelligence",
+      "videos": [
+        {
+          "title": "Darasi na 1: Artificial Intelligence",
+          "description": "Kalli wannan bidiyo domin fahimtar Artificial Intelligence da yadda ake amfani da shi.",
+          "url": "https://youtu.be/uMzUB89uSxU",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 2: Artificial Intelligence",
+          "description": "Ci gaba da koyon muhimman dabaru da tushen ilimin AI.",
+          "url": "https://youtu.be/qYNweeDHiyU",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 3: Artificial Intelligence",
+          "description": "Ƙarin bayani kan yadda AI ke aiki da misalai a aikace.",
+          "url": "https://youtu.be/JMUxmLyrhSk",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 4: Artificial Intelligence",
+          "description": "Koyi ƙarin abubuwan da suka shafi fasahar Artificial Intelligence.",
+          "url": "https://youtu.be/Yq0QkCxoTHM",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 5: Artificial Intelligence",
+          "description": "Ƙarfafa fahimtarka kan AI ta wannan darasi.",
+          "url": "https://youtu.be/ad79nYk2keg",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        }
+      ]
+    },
+    {
+      "id": "cybersecurity-basics",
+      "name": "Cybersecurity Basics",
+      "videos": [
+        {
+          "title": "Darasi na 1: Cybersecurity Basics",
+          "description": "Kalli wannan bidiyo domin koyon muhimman abubuwan tsaron yanar gizo.",
+          "url": "https://youtu.be/inWWhr5tnEA",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 2: Cybersecurity Basics",
+          "description": "Ci gaba da fahimtar yadda ake kare asusu da bayanai a intanet.",
+          "url": "https://youtu.be/r0qQbj1ycAE",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 3: Cybersecurity Basics",
+          "description": "Ƙarin koyarwa kan hanyoyin kariya daga barazanar yanar gizo.",
+          "url": "https://youtu.be/7jSYXvOOD_M",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 4: Cybersecurity Basics",
+          "description": "Koyi ƙarin dabarun kiyaye na'urori da bayanan sirri.",
+          "url": "https://youtu.be/z5nc9MDbvkw",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 5: Cybersecurity Basics",
+          "description": "Ƙarfafa fahimtarka kan Cybersecurity ta wannan darasi.",
+          "url": "https://youtu.be/X-O1-l0gP5Q",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        }
+      ]
+    },
+    {
+      "id": "software-engineering",
+      "name": "Software Engineering",
+      "videos": [
+        {
+          "title": "Jerin Darussa: Software Engineering",
+          "description": "Wannan playlist ya ƙunshi jerin darussa kan Software Engineering.",
+          "url": "https://youtube.com/playlist?list=PL_pbwdIyffslgxMVyXhnHiSn_EWTvx1G-",
+          "credit": "Third-party YouTube playlist; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 1: Software Engineering",
+          "description": "Kalli wannan bidiyo domin koyon muhimman abubuwan Software Engineering.",
+          "url": "https://youtu.be/AlqTPomaSLA",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 2: Software Engineering",
+          "description": "Ci gaba da fahimtar tsarin ƙirƙira da haɓaka manhajoji.",
+          "url": "https://youtu.be/IHx9ImEMuzQ",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 3: Software Engineering",
+          "description": "Ƙarin koyarwa kan tsarawa, gwaji da inganta software.",
+          "url": "https://youtu.be/iIxZrYzJJ7I",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 4: Software Engineering",
+          "description": "Ƙarfafa fahimtarka kan Software Engineering ta wannan darasi.",
+          "url": "https://youtu.be/5U5uSmgDFQ4",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        }
+      ]
+    },
+    {
+      "id": "creating-applications",
+      "name": "Creating Applications — Ƙirƙirar Manhajoji",
+      "videos": [
+        {
+          "title": "Darasi na 1: Yadda ake ƙirƙirar Application",
+          "description": "Wannan bidiyo yana cikin jerin darussan koyon ƙirƙirar manhaja. Ka kalla domin koyon matakan gina manhaja.",
+          "url": "https://youtu.be/XPCWdk6CO6s",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 2: Koyon ƙirƙirar Application",
+          "description": "Ci gaba da koyon yadda ake ƙirƙirar manhajoji. Ka bi bayanin bidiyon, sannan ka gwada abin da ka koya.",
+          "url": "https://youtu.be/Pb4Fbb6vVZo",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 3: Matakan Gina Manhaja",
+          "description": "Wani bidiyo daga jerin koyon ƙirƙirar application. Ka lura da matakan da aka nuna, sannan ka yi amfani da su a aikinka.",
+          "url": "https://youtu.be/D8gJK3bnNjk",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 4: Koyon Gina Application",
+          "description": "Ka kalli wannan darasi domin ƙara fahimtar yadda ake ƙirƙirar application da kuma aiwatar da abin da aka koya.",
+          "url": "https://youtu.be/3VjroRmxZ2Y",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 5: Ƙirƙirar Manhaja a Aiki",
+          "description": "Wannan bidiyo yana cikin jerin koyon application. Ka kalla, ka rubuta muhimman abubuwan da ka fahimta, sannan ka yi atisaye.",
+          "url": "https://youtu.be/wMHyLXp1y0o",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        },
+        {
+          "title": "Darasi na 6: Ƙarin Koyarwa kan Application",
+          "description": "Ƙarin bidiyo domin zurfafa fahimta kan ƙirƙirar manhajoji. Ka haɗa abin da ka koya da atisayen aikinka.",
+          "url": "https://youtu.be/RCmq8kxJcOQ",
+          "credit": "Third-party YouTube video; not owned or produced by IMRAN COMPUTER SCIENCE INSTITUTE"
+        }
+      ]
+    }
+  ]
+}
