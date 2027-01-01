@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#681d80">
+<title>Student Dashboard | IMRAN COMPUTER SCIENCE INSTITUTE</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fbf8fc;color:#392443;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}.nav{background:#681d80;color:#fff;padding:15px 0}.wrap{width:min(1280px,95%);margin:auto}.navin{display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{font-weight:900}.brand small{display:block;color:#ecd9f1;font-size:10px;letter-spacing:1.4px}.btn{border:0;border-radius:9px;padding:11px 16px;background:#20b765;color:#fff;font-weight:850;cursor:pointer}.hero{padding:42px 0 30px;background:linear-gradient(110deg,#f7ecfa,#fff)}.eyebrow{color:#76248b;font-size:11px;font-weight:900;letter-spacing:2px}.hero h1{color:#511563;font-size:clamp(27px,5vw,42px);margin:7px 0;max-width:100%;overflow-wrap:anywhere;word-break:break-word;line-height:1.18}#studentName{overflow-wrap:anywhere;word-break:break-word}.hero p{color:#786b7e;margin:0}.content{padding:28px 0 70px}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:10px 0 20px}.sectionhead h2{margin:0;color:#5e1a75}.sectionhead p{margin:4px 0 0;color:#877a8c;font-size:13px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:#fff;border:1px solid #eee3f0;border-radius:17px;padding:22px;box-shadow:0 8px 24px #32113d0a}.icon{font-size:25px}.card h3{color:#5e1a75;margin:10px 0 6px;font-size:18px}.card p{color:#786b7e;font-size:13px;min-height:42px}.card a{display:inline-block;margin-top:9px;padding:10px 14px;background:#681d80;color:#fff;border-radius:8px;font-weight:850;font-size:13px}.feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px;margin:28px 0}.feature-card{background:#fff;border:1px solid #eee3f0;border-radius:17px;padding:22px;box-shadow:0 8px 24px #32113d0a}.feature-card h3{margin:8px 0;color:#5e1a75}.feature-card p{color:#786b7e;font-size:13px;line-height:1.6}.feature-tag{display:inline-block;padding:5px 9px;border-radius:20px;background:#f2e8f6;color:#681d80;font-size:11px;font-weight:900}.feature-card button{border:0;border-radius:8px;padding:10px 14px;background:#b9aabd;color:#fff;font-weight:800}.status{padding:18px;background:#fff;border:1px solid #eee3f0;border-radius:13px;color:#786b7e}.error{background:#fff0f0;color:#a52d35}.foot{padding:25px 0;background:#4f1267;color:#ead9ef;font-size:12px}@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:520px){.feature-grid{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.navin{align-items:flex-start}.brand{font-size:13px}.sectionhead{display:block}}
+
+.video-section{padding:26px 0 34px;background:#fbf8fc}
+.institute-ai{margin:18px 0 22px;padding:20px;background:#fff;border:1px solid #dce6ef;border-radius:18px;box-shadow:0 12px 32px #102a4310;color:#102a43}
+.institute-ai-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.institute-ai-kicker{font-size:9px;letter-spacing:.15em;font-weight:900;color:#0f766e}
+.institute-ai-head h3{margin:5px 0;color:#102a43;font-size:21px}
+.institute-ai-head p{margin:0;color:#60758a;font-size:13px}
+.ai-online{display:inline-flex;align-items:center;gap:7px;padding:7px 10px;border-radius:20px;background:#e5f4f2;color:#0f766e;font-size:9px;font-weight:900;white-space:nowrap}
+.ai-online i{width:7px;height:7px;border-radius:50%;background:#16a34a}
+.ai-chat-log{height:310px;overflow-y:auto;padding:14px;background:#f4f8fc;border:1px solid #e3ebf2;border-radius:13px;display:flex;flex-direction:column;gap:12px;scroll-behavior:smooth}
+.ai-message{display:flex;align-items:flex-start;gap:9px;max-width:94%}
+.ai-message-user{align-self:flex-end;justify-content:flex-end}
+.ai-avatar{width:30px;height:30px;flex:0 0 30px;display:grid;place-items:center;background:#e5f4f2;border-radius:50%;font-size:16px}
+.ai-bubble{padding:11px 13px;background:#fff;border:1px solid #e1eaf1;border-radius:4px 13px 13px 13px;min-width:0}
+.ai-message-user .ai-bubble{background:#e8f0ff;border-color:#d7e4ff;border-radius:13px 4px 13px 13px}
+.ai-bubble strong{display:block;margin-bottom:4px;color:#2457a6;font-size:11px}
+.ai-bubble p{margin:0;color:#29465e;font-size:13px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}
+.ai-chat-form{display:flex;gap:10px;align-items:stretch;margin-top:12px}
+.ai-chat-form textarea{flex:1;min-width:0;resize:vertical;min-height:48px;max-height:130px;padding:13px;border:1px solid #ccd9e5;border-radius:11px;font:inherit;font-size:14px;color:#102a43;outline:none}
+.ai-chat-form textarea:focus{border-color:#2457d6;box-shadow:0 0 0 3px #2457d61a}
+.ai-chat-form button{border:0;border-radius:11px;padding:0 20px;background:#0f766e;color:#fff;font-weight:850;cursor:pointer}
+.ai-chat-form button:disabled{opacity:.6;cursor:wait}
+.ai-chat-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:9px;color:#718397;font-size:11px}
+.ai-chat-foot button{border:0;background:none;color:#2457d6;font-size:11px;font-weight:800;cursor:pointer}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:620px){.institute-ai{padding:14px;border-radius:15px}.institute-ai-head{align-items:flex-start}.institute-ai-head h3{font-size:18px}.ai-online{font-size:8px}.ai-chat-log{height:330px;padding:10px}.ai-message{max-width:100%}.ai-chat-form{gap:7px}.ai-chat-form button{padding:0 13px}.ai-chat-foot{align-items:flex-start;flex-direction:column}}
+
+.ai-banner{background:linear-gradient(125deg,#351044,#76248b);color:#fff;border-radius:18px;padding:24px;margin-bottom:18px;box-shadow:0 12px 28px #4f126725}
+.ai-label{font-size:10px;letter-spacing:1.8px;font-weight:900;color:#efd7fa}
+.video-heading{margin:9px 0 12px;color:#fff;font-size:clamp(20px,4vw,27px)}
+.video-intro{margin:0;color:#f0e4f4;font-size:14px;line-height:1.7;max-width:820px}
+.ai-points{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}.ai-points span{padding:7px 11px;background:#ffffff20;border:1px solid #ffffff35;border-radius:30px;font-size:12px;font-weight:800}
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.video-card{background:#fff;border:1px solid #eee3f0;border-radius:16px;padding:15px;box-shadow:0 8px 24px #32113d0a;min-width:0}
+.video-card h3{color:#5e1a75;margin:13px 0 5px}.video-card p{color:#786b7e;font-size:13px;line-height:1.55;margin:0}
+.video-poster{aspect-ratio:16/9;border-radius:11px;background:radial-gradient(circle at 70% 25%,#a75bc0,#4b1763 65%,#24102e);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;color:#fff}
+.video-poster span{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#ffffff28;border:2px solid #fff;font-size:23px;padding-left:4px}
+.video-poster small{font-size:11px;letter-spacing:2px;font-weight:900}.poster-two{background:radial-gradient(circle at 25% 25%,#4b9eac,#173b60 65%,#151c38)}
+.video-fallback{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;padding:12px 14px;background:#681d80;color:#fff;border-radius:8px;font-size:12px;font-weight:850;text-align:center}
+@media(max-width:620px){.video-grid{grid-template-columns:1fr}.video-section{padding:20px 0 26px}.ai-banner{padding:19px}.video-heading{font-size:20px}}
+
+
+/* Mobile-first overflow and readable controls */
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+.wrap{width:min(1280px,calc(100% - 40px));max-width:100%;margin-inline:auto}
+.nav,.hero,.video-section,.content,.foot{max-width:100%;overflow-x:clip}
+.navin,.ai-banner,.video-card,.feature-card,.card{min-width:0;max-width:100%}
+.ai-banner,.video-card,.feature-card{overflow-wrap:anywhere}
+.video-heading{overflow-wrap:anywhere;line-height:1.25}
+.video-fallback{width:100%;overflow-wrap:anywhere}
+#certificateCourse{display:block;width:100%;max-width:100%;min-width:0;font:500 16px/1.4 system-ui,sans-serif;white-space:normal}
+#certificateCourse option{font-size:14px;white-space:normal}
+@media(max-width:620px){
+ .wrap{width:calc(100% - 28px)}
+ .nav{padding:12px 0}
+ .navin{align-items:center;gap:8px}
+ .brand{font-size:12px;line-height:1.35;max-width:72%;overflow-wrap:anywhere}
+ .navin .btn{flex:0 0 auto;padding:10px 12px;font-size:13px}
+ .hero{padding:30px 0 24px}.hero h1{font-size:clamp(25px,7vw,34px)}
+ .ai-banner{padding:17px;border-radius:15px}
+ .video-section{padding:18px 0 24px}
+ .video-grid{grid-template-columns:minmax(0,1fr)}
+ .feature-grid,.grid{grid-template-columns:minmax(0,1fr)}
+ .feature-card,.card{padding:17px}
+ .sectionhead{display:block}
+}
+
+/* V8 student workspace — premium navy/blue/teal */
+:root{color-scheme:light;--sd-ink:#102a43;--sd-blue:#2457d6;--sd-teal:#0f766e;--sd-line:#dce6ef}
+body{background:#f3f7fb!important;color:var(--sd-ink)!important}
+.nav{background:linear-gradient(110deg,#071a2d,#123b5b)!important;border-bottom:1px solid #254b68;box-shadow:0 8px 26px #102a4318}
+.nav .brand{color:#fff!important;letter-spacing:.02em}.nav .brand small{color:#b8d8e8!important}
+.nav .btn{background:#0f766e!important;border:1px solid #42a99b}
+.hero{background:radial-gradient(ellipse at 85% 10%,#d9f2f0 0,transparent 42%),linear-gradient(115deg,#eaf1fb,#fff)!important;border-bottom:1px solid var(--sd-line)}
+.hero .eyebrow{color:#0f766e!important;letter-spacing:.16em}
+.hero h1{color:#102a43!important}.hero p{color:#526b80!important}
+.content{padding-top:34px}
+.sectionhead h2{color:#102a43!important;letter-spacing:-.03em}
+.sectionhead p{color:#60758a!important}
+.grid .card,.feature-card{background:#fff!important;border:1px solid #dce6ef!important;border-radius:18px!important;box-shadow:0 10px 30px #102a430c!important;transition:transform .18s ease,box-shadow .18s ease}
+.grid .card:hover,.feature-card:hover{transform:translateY(-3px);box-shadow:0 16px 36px #102a4318!important}
+.card h3,.feature-card h3{color:#163e5b!important}
+.card p,.feature-card p{color:#5d7184!important;line-height:1.65}
+.card a,.video-fallback{background:#1d4ed8!important;border-radius:10px!important}
+.feature-tag{background:#e5f4f2!important;color:#0f766e!important}
+.feature-card button{border-radius:10px!important}
+.ai-banner{background:linear-gradient(120deg,#102a43,#155e75)!important;box-shadow:0 16px 34px #102a4320!important}
+.ai-label{color:#a7f3d0!important}
+.status{background:#fff;border:1px solid #dce6ef;border-radius:13px;color:#526b80}
+@media(max-width:600px){.hero{padding:30px 0 25px}.content{padding-top:24px}.grid .card,.feature-card{border-radius:15px!important}}
+
+
+/* Learning overview — additive enhancement; existing dashboard sections remain unchanged */
+.learning-overview{padding:26px 0 8px}
+.overview-heading{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:14px}
+.overview-heading h2{margin:5px 0;color:#102a43;font-size:clamp(20px,3vw,26px)}
+.overview-heading p{margin:0;color:#60758a;font-size:13px}
+.overview-kicker{font-size:10px;font-weight:900;letter-spacing:.16em;color:#0f766e}
+.overview-live{font-size:10px;font-weight:900;letter-spacing:.08em;color:#0f766e;background:#e5f4f2;border-radius:30px;padding:8px 11px;white-space:nowrap}
+.overview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.overview-card{display:flex;align-items:center;gap:14px;min-width:0;padding:18px;background:#fff;border:1px solid #dce6ef;border-radius:16px;box-shadow:0 10px 25px #102a430a}
+.overview-icon{width:44px;height:44px;flex:0 0 44px;display:grid;place-items:center;background:#eaf2ff;border-radius:13px;font-size:21px}
+.overview-label{display:block;color:#60758a;font-size:12px;font-weight:700}
+.overview-card strong{display:block;margin-top:3px;color:#102a43;font-size:27px;line-height:1.1;font-variant-numeric:tabular-nums}
+@media(max-width:620px){.learning-overview{padding-top:20px}.overview-heading{align-items:flex-start;flex-direction:column}.overview-grid{grid-template-columns:1fr;gap:10px}.overview-card{padding:14px}.overview-card strong{font-size:24px}}
+.overview-details{margin-top:14px;padding:18px;background:#fff;border:1px solid #dce6ef;border-radius:16px}
+.overview-details h3{margin:0 0 12px;color:#163e5b;font-size:15px}
+.overview-course{padding:12px 0;border-top:1px solid #edf1f5}
+.overview-course:first-of-type{border-top:0}
+.overview-course-top{display:flex;justify-content:space-between;gap:12px;align-items:center;color:#29465e;font-size:13px;font-weight:750}
+.overview-course-top small{color:#60758a;font-weight:700;white-space:nowrap}
+.overview-track{height:8px;margin-top:8px;border-radius:20px;background:#eaf0f5;overflow:hidden}
+.overview-fill{height:100%;border-radius:20px;background:linear-gradient(90deg,#1d4ed8,#0f766e)}
+.overview-empty{margin:0;color:#60758a;font-size:13px;line-height:1.6}
+@media(max-width:620px){.overview-details{padding:14px}.overview-course-top{align-items:flex-start;flex-direction:column;gap:4px}}
+
+
+
+/* Creative Studio — premium student design workspace */
+.creative-studio-card{position:relative;display:flex;align-items:center;justify-content:space-between;gap:22px;margin:20px auto 24px;padding:25px 28px;border:1px solid #cfe1ed;border-radius:20px;background:radial-gradient(circle at 88% 12%,#d5f4eb 0,transparent 34%),linear-gradient(115deg,#102a43,#174b63);color:#fff;box-shadow:0 18px 42px #102a4320;overflow:hidden}
+.creative-studio-copy{position:relative;z-index:1;max-width:720px}.creative-studio-kicker{font-size:10px;font-weight:900;letter-spacing:.18em;color:#9be7d4}.creative-studio-card h2{margin:7px 0 6px;color:#fff;font-size:clamp(20px,3vw,27px)}.creative-studio-card p{margin:0;color:#d7e8f1;font-size:13px;line-height:1.65}.creative-studio-action{position:relative;z-index:1;flex:0 0 auto;display:inline-flex;align-items:center;gap:9px;padding:13px 17px;border-radius:11px;background:#d7ad61;color:#102a43!important;text-decoration:none;font-size:13px;font-weight:900;box-shadow:0 8px 20px #061a2a30}.creative-studio-action:hover{background:#f0cb83;transform:translateY(-2px)}
+/* Refined AI assistant visual identity */
+.institute-ai{border:1px solid #cfe1ed!important;background:linear-gradient(145deg,#fff 0%,#f4f9fc 100%)!important;box-shadow:0 18px 42px #102a4310!important}
+.institute-ai-head{padding-bottom:13px;border-bottom:1px solid #e3edf3}
+.institute-ai-kicker{color:#0f766e!important}
+.institute-ai-head h3{color:#102a43!important}
+.ai-online{background:#e4f7f1!important;color:#087f68!important}
+.ai-chat-log{background:linear-gradient(145deg,#eef5fb,#f7fafc)!important;border-color:#d9e6ef!important}
+.ai-message-bot .ai-avatar{background:linear-gradient(145deg,#d7f4ed,#dce9ff)!important}
+.ai-message-bot .ai-bubble{border-color:#dbe7ef!important;box-shadow:0 4px 14px #102a4308}
+.ai-message-user .ai-bubble{background:linear-gradient(135deg,#e7efff,#e6f7f4)!important;border-color:#d4e4f3!important}
+.ai-chat-form textarea{border-color:#cbdce8!important}
+.ai-chat-form textarea:focus{border-color:#0f8b80!important;box-shadow:0 0 0 3px #0f8b8018!important}
+.ai-chat-form button{background:linear-gradient(135deg,#0f766e,#145c83)!important;box-shadow:0 7px 18px #0f766e25}
+.ai-chat-foot button{color:#2457a6!important}
+@media(max-width:620px){.creative-studio-card{align-items:flex-start;flex-direction:column;padding:20px;border-radius:16px;gap:15px}.creative-studio-action{width:100%;justify-content:center}.creative-studio-card p{font-size:12px}}
+</style>
+  <link rel="stylesheet" href="assets/global-ui.css?v=9">
+</head>
+<body>
+<header class="nav"><div class="wrap navin"><a class="brand" href="index.html">IMRAN COMPUTER SCIENCE INSTITUTE<small>STUDENT PORTAL</small></a><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end"><a class="btn" href="./advertiser.html" style="display:inline-block;text-decoration:none;background:#d6a84f!important;color:#102a43!important;border:1px solid #f1d28c">📢 Advertiser Login / Sign Up</a><button class="btn" id="logout">Log Out</button></div></div></header>
+
+<section class="hero"><div class="wrap"><div class="eyebrow">YOUR LEARNING SPACE</div><h1>Welcome, <span id="studentName">Student</span> 👋</h1><p>Choose a course and continue learning at your own pace.</p></div></section>
+<section class="wrap learning-overview" aria-label="Learning overview">
+  <div class="overview-heading"><div><span class="overview-kicker">YOUR PROGRESS</span><h2>Learning Overview</h2><p>A quick look at your learning journey.</p></div><span class="overview-live">● PERSONAL DASHBOARD</span></div>
+  <div class="overview-grid">
+    <article class="overview-card"><span class="overview-icon">📘</span><div><span class="overview-label">Lessons completed</span><strong id="overviewLessons">—</strong></div></article>
+    <article class="overview-card"><span class="overview-icon">🚀</span><div><span class="overview-label">Courses with progress</span><strong id="overviewCourses">—</strong></div></article>
+    <article class="overview-card"><span class="overview-icon">🏅</span><div><span class="overview-label">Certificates earned</span><strong id="overviewCertificates">—</strong></div></article>
+  </div>
+  <div id="overviewDetails" class="overview-details" aria-live="polite"><p>Loading your course progress…</p></div>
+</section>
+<section class="wrap" style="padding:0 0 12px" aria-label="Creative Studio">
+ <div class="creative-studio-card">
+  <div class="creative-studio-copy"><span class="creative-studio-kicker">YOUR DESIGN WORKSPACE · NOW AVAILABLE</span><h2>🎨 Creative Studio — Design Like a Pro</h2><p>Ƙirƙiri flyers, posters, social media graphics da sauran designs kai tsaye a cikin student portal. Yi amfani da templates, rubutu, shapes, hotuna da kayan gyara na zamani.</p></div>
+  <a class="creative-studio-action" href="graphic-studio.html">Open Creative Studio <span aria-hidden="true">↗</span></a>
+ </div>
+</section>
+<section class="video-section"><div class="wrap">
+<div class="ai-banner"><span class="ai-label">DIGITAL EMPIRE · TECHNOLOGY SPOTLIGHT</span><h2 class="video-heading">🤖 FASAHA ZAMANI: ARTIFICIAL INTELLIGENCE (AI)</h2><p class="video-intro">AI na sauya yadda duniya ke aiki — daga ilimi da kasuwanci zuwa ƙirƙira da gina manhajoji. Kalli waɗannan bidiyoyi domin fahimtar damar da fasahar AI ke buɗewa, da yadda za ka fara koyon amfani da ita cikin hikima.</p><div class="ai-points"><span>💡 Sabbin dabaru</span><span>🚀 Ƙirƙira da aiki</span><span>🧠 Ilimin gobe</span></div></div>
+<section class="institute-ai unified-ai" id="instituteAI" aria-labelledby="unifiedAITitle">
+ <div class="institute-ai-head"><div><span class="institute-ai-kicker">IMRAN COMPUTER SCIENCE INSTITUTE</span><h3 id="unifiedAITitle">🤖 IMRAN AI — Mataimaki Guda</h3><p>Wuri guda ɗaya don tambayoyi, rubutu da ƙirƙirar hotuna.</p></div><span class="ai-online"><i></i> AI ONLINE</span></div>
+ <div class="unified-ai-modes" role="group" aria-label="Zaɓi aikin AI">
+  <button type="button" class="unified-ai-mode active" data-mode="auto" aria-pressed="true">✨ Auto — AI ta zaɓa</button>
+  <button type="button" class="unified-ai-mode" data-mode="chat" aria-pressed="false">💬 Rubutu & Tambayoyi</button>
+  <button type="button" class="unified-ai-mode" data-mode="tutor" aria-pressed="false">📚 Malamin Darussa</button>
+  <button type="button" class="unified-ai-mode" data-mode="image" aria-pressed="false">🎨 Ƙirƙirar Hoto</button>
+ </div>
+ <div class="unified-ai-description" id="unifiedAIDescription">Rubuta abin da kake so kawai. IMRAN AI za ta gane ko kana neman amsa/rubutu ko ƙirƙirar hoto.</div>
+ <div class="ai-chat-log" id="aiChatLog" role="log" aria-live="polite" aria-relevant="additions">
+  <div class="ai-message ai-message-bot"><span class="ai-avatar">🤖</span><div class="ai-bubble"><strong>Assalamu alaikum! 👋</strong><p>Ni ne IMRAN AI. Ka rubuta bukatarka kawai; zan gane ko kana son bayani, rubutu ko ƙirƙirar hoto.</p></div></div>
+ </div>
+ <div class="unified-ai-image-result" id="unifiedAIImageResult" hidden>
+  <img id="unifiedAIGeneratedImage" alt="Hoton da IMRAN AI ya ƙirƙira">
+  <a id="unifiedAIImageDownload" download="imran-ai-creation.png">⬇️ Sauke Hoton da aka ƙirƙira</a>
+ </div>
+ <form class="ai-chat-form unified-ai-form" id="aiChatForm">
+  <label class="sr-only" for="aiChatInput" id="unifiedAIInputLabel">Rubuta tambayarka</label>
+  <textarea id="aiChatInput" rows="3" maxlength="2000" placeholder="Rubuta tambayarka a nan..." required></textarea>
+  <button type="submit" id="aiChatSend">Aika ➤</button>
+ </form>
+ <div class="ai-chat-foot"><span id="aiChatStatus" role="status">Ana iya amfani da Hausa ko Turanci.</span><button type="button" id="aiChatClear">Share tattaunawa</button></div>
+ <small class="unified-ai-note">Lura: ƙirƙirar hoto na amfani da Cloudflare AI credits. Kada ka aika kalmomin sirri ko bayanan banki.</small>
+</section>
+<style>
+.unified-ai{padding:22px!important;border-radius:20px!important}
+.unified-ai-modes{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 10px}
+.unified-ai-mode{min-height:44px;padding:10px 16px;border:1px solid #cbdce8;border-radius:11px;background:#fff;color:#173b55;font-weight:850;cursor:pointer}
+.unified-ai-mode.active{background:linear-gradient(135deg,#0f766e,#145c83);border-color:transparent;color:#fff;box-shadow:0 7px 18px #0f766e25}
+.unified-ai-description{font-size:13px;color:#526579;margin:0 0 12px}
+.unified-ai-form{margin-top:12px}
+.unified-ai-form textarea{width:100%;min-height:82px;resize:vertical}
+.unified-ai-image-result{margin:14px 0;padding:12px;border:1px solid #d5e5ee;border-radius:14px;background:#f4f9fc}
+.unified-ai-image-result img{display:block;width:100%;max-height:560px;object-fit:contain;border-radius:10px;background:#102a43}
+.unified-ai-image-result a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;padding:0 16px;border-radius:10px;background:#d9fff0;color:#086b5d;font-weight:900}
+.unified-ai-note{display:block;margin-top:12px;color:#667b8c;font-size:11px;line-height:1.6}
+@media(max-width:620px){.unified-ai{padding:15px!important}.unified-ai-modes{display:grid;grid-template-columns:1fr 1fr;gap:7px}.unified-ai-mode{padding:9px 7px;font-size:12px}.unified-ai-form{display:flex;flex-direction:column}.unified-ai-form button{width:100%;min-height:46px}}
+</style>
+<script>
+(()=> {
+ const endpoint="https://nexora-ai-api.khalifamusauba.workers.dev/";
+ const form=document.getElementById("aiChatForm"),input=document.getElementById("aiChatInput");
+ const log=document.getElementById("aiChatLog"),send=document.getElementById("aiChatSend");
+ const status=document.getElementById("aiChatStatus"),clear=document.getElementById("aiChatClear");
+ const description=document.getElementById("unifiedAIDescription");
+ const imageResult=document.getElementById("unifiedAIImageResult");
+ const generatedImage=document.getElementById("unifiedAIGeneratedImage");
+ const imageDownload=document.getElementById("unifiedAIImageDownload");
+ const modeButtons=[...document.querySelectorAll(".unified-ai-mode")];
+ if(!form||!input||!log||!send)return;
+ let mode="auto";const history=[];
+ const detectIntent=prompt=>{
+  const p=prompt.toLocaleLowerCase();
+  const imageIntent=/(ƙirƙir|kirkir|zana|zanamin|hoton|hoto|zane|poster|flyer|logo|thumbnail|wallpaper|illustration|generate\s+(an?\s+)?image|create\s+(an?\s+)?image|make\s+(me\s+)?(an?\s+)?(image|picture)|draw\s+(me\s+)?(an?\s+)?(image|picture)|design\s+(a\s+)?(logo|poster|flyer|banner))/i;
+  const tutorIntent=/(darasi|darussa|course|lesson|koyar|koya|koyon|malami|quiz|jarrabawa|exam|html|css|javascript|python|programming|computer fundamentals|database|cybersecurity|artificial intelligence|web development)/i;
+  if(imageIntent.test(prompt))return "image";
+  if(tutorIntent.test(prompt))return "tutor";
+  return "chat";
+ };
+ const addMessage=(role,text)=>{
+  const row=document.createElement("div");row.className="ai-message "+(role==="user"?"ai-message-user":"ai-message-bot");
+  if(role!=="user"){const avatar=document.createElement("span");avatar.className="ai-avatar";avatar.textContent="🤖";row.appendChild(avatar);}
+  const bubble=document.createElement("div");bubble.className="ai-bubble";
+  const label=document.createElement("strong");label.textContent=role==="user"?"Kai":"IMRAN AI";
+  const body=document.createElement("p");body.textContent=text;bubble.append(label,body);row.appendChild(bubble);log.appendChild(row);log.scrollTop=log.scrollHeight;return row;
+ };
+ const setMode=next=>{
+  mode=next;modeButtons.forEach(b=>{const active=b.dataset.mode===mode;b.classList.toggle("active",active);b.setAttribute("aria-pressed",String(active));});
+  imageResult.hidden=true;
+  if(mode==="image"){description.textContent="Yanayin ƙirƙirar hoto: bayyana hoton da kake son IMRAN AI ta ƙirƙira.";input.placeholder="Misali: Ƙirƙiri hoton birni na zamani da dare...";input.maxLength=1200;send.textContent="✨ Ƙirƙiri Hoto";status.textContent="An zaɓi ƙirƙirar hoto kai tsaye.";}
+  else if(mode==="chat"){description.textContent="Yanayin rubutu: tambayoyi, bayani, fassara da taimakon rubutu.";input.placeholder="Rubuta tambayarka a nan...";input.maxLength=2000;send.textContent="Aika ➤";status.textContent="An zaɓi yanayin rubutu kai tsaye.";}
+  else if(mode==="tutor"){description.textContent="Malamin AI zai koyar da darussa a hankali, ya ba da misalai, ayyukan gwaji da tambayoyin fahimta.";input.placeholder="Misali: Ka koya min HTML daga matakin farko...";input.maxLength=2000;send.textContent="Tambayi Malami ➤";status.textContent="An zaɓi Malamin Darussa.";}
+  else{description.textContent="Rubuta bukatarka kawai. IMRAN AI za ta gane ko kana neman amsa, darasi ko ƙirƙirar hoto.";input.placeholder="Misali: Ka bayyana min AI, koya min Python, ko ƙirƙiri hoto...";input.maxLength=2000;send.textContent="Aika ➤";status.textContent="Auto yana kunne: AI za ta zaɓi aikin da ya dace.";}
+  input.focus();
+ };
+ modeButtons.forEach(b=>b.addEventListener("click",()=>setMode(b.dataset.mode)));
+ form.addEventListener("submit",async event=>{
+  event.preventDefault();const prompt=input.value.trim();if(!prompt)return;
+  const max=mode==="image"?1200:2000;if(prompt.length>max){status.textContent="Rubutun ya yi tsawo. Ka rage shi zuwa haruffa "+max+".";return;}
+  const activeMode=mode==="auto"?detectIntent(prompt):mode;addMessage("user",prompt);input.value="";input.style.height="auto";
+  if(mode==="auto")status.textContent=activeMode==="image"?"An gane cewa kana son hoto. Ana fara ƙirƙirawa…":"An gane cewa kana neman amsa ko rubutu. Ana shiryawa…";
+  send.disabled=true;input.disabled=true;modeButtons.forEach(b=>b.disabled=true);
+  if(activeMode==="image"){
+   send.textContent="Ana ƙirƙira…";status.textContent="IMRAN AI na ƙirƙirar hotonka. Wannan na iya ɗaukar ɗan lokaci…";
+   try{
+    const response=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({mode:"generate_image",prompt})});
+    let data={};try{data=await response.json()}catch{}
+    if(!response.ok||!data.image)throw new Error(data.detail||data.error||"Ba a samu hoton ba. Ka sake gwadawa.");
+    generatedImage.src=data.image;imageDownload.href=data.image;imageResult.hidden=false;
+    status.textContent="An ƙirƙiri hoton cikin nasara. Za ka iya sauke shi.";
+   }catch(error){addMessage("assistant",error.message||"An samu matsala wajen ƙirƙirar hoto.");status.textContent="Ƙirƙirar hoto ta samu matsala. Ka sake gwadawa.";}
+  }else{
+   send.textContent="Ana tunani…";status.textContent="IMRAN AI na shirya maka amsa…";
+   history.push({role:"user",content:prompt});const typing=addMessage("assistant","Ina nazari kan tambayarka…");
+   try{
+    const recent=history.slice(-8).map(x=>(x.role==="user"?"Dalibi":"IMRAN AI")+": "+x.content).join("\n\n");
+    const response=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:(activeMode==="tutor"?"Ka yi aiki a matsayin Malamin IMRAN COMPUTER SCIENCE INSTITUTE. Ka koyar a matakai masu sauƙin fahimta, ka fara daga abin da ɗalibi ya sani, ka yi amfani da misalai masu aiki, ka ba da ƙaramin aikin gwaji da tambayoyin fahimta. Kada ka yi iƙirarin cewa ka ga ci gaban ɗalibin ko takamaiman darasin shafinsa idan ba a ba ka wannan bayanin ba. Idan tambaya tana Hausa, ka amsa da Hausa. ":"Ka amsa a matsayin IMRAN AI na IMRAN COMPUTER SCIENCE INSTITUTE. Ka ba da amsa mai amfani, gaskiya, mai saukin fahimta. Idan tambaya tana Hausa, ka amsa da Hausa. ")+"Ga tattaunawar baya domin samun mahalli:\n"+recent})});
+    let data={};try{data=await response.json()}catch{}
+    if(!response.ok||!data.reply)throw new Error(data.detail||data.error||"An samu matsala wajen samun amsa.");
+    typing.querySelector(".ai-bubble p").textContent=data.reply;history.push({role:"assistant",content:data.reply});status.textContent="An samu amsa. Za ka iya ci gaba da tambaya.";
+   }catch(error){typing.querySelector(".ai-bubble p").textContent=error.message||"Ba a samu amsa ba.";status.textContent="Haɗin AI ya samu matsala. Ka sake gwadawa.";}
+  }
+  send.disabled=false;input.disabled=false;modeButtons.forEach(b=>b.disabled=false);send.textContent=mode==="image"?"✨ Ƙirƙiri Hoto":"Aika ➤";input.focus();log.scrollTop=log.scrollHeight;
+ });
+ input.addEventListener("keydown",event=>{if(event.key==="Enter"&&!event.shiftKey){event.preventDefault();form.requestSubmit();}});
+ clear.addEventListener("click",()=>{history.length=0;log.innerHTML="";imageResult.hidden=true;addMessage("assistant","An share tattaunawar da ta gabata. Sannu da dawowa! Ni ne IMRAN AI.");status.textContent="An fara sabuwar tattaunawa.";});
+ setMode("auto");
+})();
+</script>
+<div class="video-grid">
+<article class="video-card"><div class="video-poster"><span>▶</span><small>AI VIDEO 01</small></div><h3>Fahimtar Fasahar AI</h3><p>Buɗe bidiyon farko domin ƙarin koyo game da fasahar zamani.</p><a class="video-fallback" href="https://www.facebook.com/share/r/1A3nMnBH55/" target="_blank" rel="noopener noreferrer">▶ KALLI BIDIYO NA 1 A FACEBOOK</a></article>
+<article class="video-card"><div class="video-poster poster-two"><span>▶</span><small>AI VIDEO 02</small></div><h3>AI da Damar Ƙirƙira</h3><p>Ci gaba da kallon bidiyo na biyu domin faɗaɗa iliminka kan AI.</p><a class="video-fallback" href="https://www.facebook.com/share/v/1EzHKaWoUN/" target="_blank" rel="noopener noreferrer">▶ KALLI BIDIYO NA 2 A FACEBOOK</a></article>
+</div></div></section>
+<main class="wrap content"><div class="sectionhead"><div><h2>My Courses</h2><p>All currently listed institute courses are available from your student account.</p></div></div><div id="courses" class="grid"><div class="status">Loading your courses…</div></div></main>
+<section class="wrap" style="padding:0 0 38px"><div class="sectionhead"><div><h2>Student Benefits</h2><p>Certificates and monthly learning access.</p></div></div><div class="feature-grid"><article class="feature-card"><div class="icon">📢</div><span class="feature-tag">ADVERTISE WITH US</span><h3>Advertiser Login / Sign Up</h3><p>Kasuwanci ko kamfani na iya tallata hajarsa ko ayyukansa a shafin institute. Ƙirƙiri advertiser account domin aika buƙatar talla da bibiyar matsayinta.</p><a href="./advertiser.html" style="display:inline-block;margin-top:9px;padding:11px 15px;background:#0f766e;color:#fff;border-radius:9px;font-weight:850;text-decoration:none">Open Advertiser Portal →</a></article><article class="feature-card"><div class="icon">🎓</div><span class="feature-tag" id="certificateFeeTag">FREE COURSE + FREE CERTIFICATE · COMPUTER FUNDAMENTALS & HTML/CSS</span><h3>My Certificates</h3><p>Dukkan courses da official certificates kyauta ne. Za ka samu certificate bayan ka kammala darussa 5 na course ɗin.</p><label for="certificateCourse" style="display:block;font-size:13px;font-weight:800;color:#5e1a75;margin:12px 0 6px">Zaɓi course ɗin da ka kammala</label><select id="certificateCourse" style="width:100%;padding:11px;border:1px solid #e5d8e9;border-radius:8px;margin-bottom:10px"><option value="">Loading courses...</option></select><button type="button" id="requestCertificate">Choose a Completed Course</button><button type="button" id="testCertifier" style="display:block;margin-top:10px;background:#b8860b;color:#fff;border:0;border-radius:8px;padding:10px 14px;font-weight:850;cursor:pointer">🧪 Gwada Certifier (Test Certificate)</button><p id="certificateStatus" style="font-size:12px;margin-top:9px"></p></article><article class="feature-card"><div class="icon">🎉</div><span class="feature-tag">100% FREE LEARNING</span><h3>No Subscription Required</h3><p>Ba a buƙatar biyan kuɗi ko subscription. Buɗe dukkan darussa kyauta, ka yi koyo a lokacin da ya dace da kai.</p></article></div></section>
+<section class="wrap" style="padding:0 0 38px"><div class="sectionhead"><div><h2>My Issued Certificates</h2><p>Certificates you have earned — including FREE course certificates.</p></div></div><div id="certificateList" class="status">Loading certificates…</div></section>
+<script type="module">
+import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
+const sb=createClient("https://jswfiuxoftvhdjnwftzn.supabase.co","sb_publishable_uqXBnDpbrqEGb_QL3EMGzQ_dqMfRmeu");
+const freeCertificateCourses=new Set(["computer-fundamentals","html-css","javascript","python-programming","web-development","database-backend","artificial-intelligence","cybersecurity-basics","software-engineering","creating-applications"]);
+const courseNames={"computer-fundamentals":"Computer Fundamentals","html-css":"HTML & CSS","javascript":"JavaScript","python-programming":"Python Programming","web-development":"Web Development","database-backend":"Database & Backend","artificial-intelligence":"Artificial Intelligence","cybersecurity-basics":"Cybersecurity Basics","software-engineering":"Software Engineering","creating-applications":"Creating Applications"};
+const {data:{session}}=await sb.auth.getSession();
+if(session){
+ const activitySessionKey="imran_activity_session";
+ let activitySession=sessionStorage.getItem(activitySessionKey);
+ if(!activitySession){activitySession=(crypto.randomUUID?crypto.randomUUID():String(Date.now())+"-"+Math.random().toString(36).slice(2));sessionStorage.setItem(activitySessionKey,activitySession);}
+ const logStudentActivity=async(type="page_view")=>{
+  try{await sb.from("student_activity").insert({user_id:session.user.id,page_path:location.pathname,course_id:null,activity_type:type,session_id:activitySession});}
+  catch(error){console.warn("Student activity tracking unavailable",error);}
+ };
+ logStudentActivity("page_view");
+ let activityHeartbeat=setInterval(()=>{if(!document.hidden)logStudentActivity("heartbeat");},5*60*1000);
+ document.addEventListener("visibilitychange",()=>{if(!document.hidden)logStudentActivity("heartbeat");});
+ const select=document.getElementById("certificateCourse"),status=document.getElementById("certificateStatus"),button=document.getElementById("requestCertificate");
+ const testButton=document.getElementById("testCertifier");
+ testButton.addEventListener("click",async()=>{
+  testButton.disabled=true;testButton.textContent="Ana gwada Certifier…";status.textContent="Ana ƙoƙarin bayar da test certificate zuwa email ɗin account ɗinka.";
+  try{
+   const {data,error}=await sb.functions.invoke("test-certifier-issuance",{body:{}});
+   if(error){let msg=error.message;if(error.context?.json){try{const x=await error.context.json();msg=x.error||x.message||msg}catch{}}throw new Error(msg);}
+   if(!data?.success)throw new Error(data?.error||"Ba a iya bayar da test certificate ba.");
+   testButton.textContent=data.already_issued?"Test Certificate Ya Riga Ya Fito":"An Kammala Gwajin Certifier ✓";
+   status.innerHTML="An aika test certificate zuwa <strong>"+data.recipient_email+"</strong>. Status: <strong>"+(data.status||"issued")+"</strong><br>Credential ID: "+data.credential_id;
+  }catch(e){testButton.disabled=false;testButton.textContent="Sake Gwada Certifier";status.textContent=e.message||"An samu matsala wajen gwada Certifier.";}
+ });
+ const [{data:progress,error:progressError},{data:certs,error:certError}] = await Promise.all([
+  sb.from("lesson_progress").select("course_id,lesson_index,completed").eq("user_id",session.user.id).eq("completed",true),
+  sb.from("certificates").select("id,course_id,certificate_number,issued_at,certifier_credential_id,certifier_status").eq("user_id",session.user.id).order("issued_at",{ascending:false})
+ ]);
+ const overviewDetails=document.getElementById("overviewDetails");
+ const overviewIds=["overviewLessons","overviewCourses","overviewCertificates"];
+ const done=new Map();
+ if(progressError||certError){
+  overviewIds.forEach(id=>document.getElementById(id).textContent="—");
+  overviewDetails.innerHTML='<p class="overview-empty">Ba a iya ɗauko bayanan ci gaban karatu a yanzu ba. Ka sake buɗe dashboard ko ka gwada daga baya.</p>';
+  console.error("Dashboard overview query failed",{progressError,certError});
+ }else{
+  (progress||[]).forEach(x=>{if(!done.has(x.course_id))done.set(x.course_id,new Set());done.get(x.course_id).add(x.lesson_index)});
+  const lessonCount=(progress||[]).length;
+  const activeCourseCount=done.size;
+  document.getElementById("overviewLessons").textContent=lessonCount.toLocaleString("en-NG");
+  document.getElementById("overviewCourses").textContent=activeCourseCount.toLocaleString("en-NG");
+  document.getElementById("overviewCertificates").textContent=(certs||[]).length.toLocaleString("en-NG");
+  const courseProgress=[...done.entries()].sort((a,b)=>b[1].size-a[1].size);
+  overviewDetails.innerHTML='<h3>Course Progress</h3>'+(courseProgress.length?courseProgress.map(([id,lessons])=>{const count=lessons.size;const percent=Math.min(100,Math.round(count/5*100));const name=courseNames[id]||id;const state=count>=5?'Course requirements completed':'In progress';return '<div class="overview-course"><div class="overview-course-top"><span>'+name+'</span><small>'+count+' / 5 lessons · '+state+'</small></div><div class="overview-track" role="progressbar" aria-label="'+name+' progress" aria-valuemin="0" aria-valuemax="5" aria-valuenow="'+Math.min(count,5)+'"><div class="overview-fill" style="width:'+percent+'%"></div></div></div>';}).join(''):'<p class="overview-empty">Ba ka fara kammala darasi ba tukuna. Buɗe course daga ƙasa, sannan ka danna “Mark as completed” bayan ka gama kowane darasi domin a riƙa nuna ci gabanka a nan.</p>');
+ }
+ const issued=new Set((certs||[]).map(x=>x.course_id));
+ const eligibleCourses=Object.entries(courseNames).filter(([id])=>(done.get(id)?.size||0)>=5&&!issued.has(id));
+ select.disabled=eligibleCourses.length===0;
+ select.innerHTML='<option value="">'+(eligibleCourses.length?'-- Zaɓi course da ka kammala --':'🔒 Kammala darussa 5 domin buɗe certificate')+'</option>'+eligibleCourses.map(([id,name])=>'<option value="'+id+'">'+name+(freeCertificateCourses.has(id)?' · COURSE FREE · CERTIFICATE FREE':' · CERTIFICATE ₦2,000')+'</option>').join('');
+ const list=document.getElementById("certificateList");
+ list.innerHTML=certs?.length?certs.map(x=>'<div style="padding:15px 0;border-bottom:1px solid #eee"><strong>'+courseNames[x.course_id]+'</strong> · '+x.certificate_number+'<br><span style="display:inline-block;margin:6px 0;color:#16703a;font-size:12px;font-weight:800">✓ Official Institute Certificate</span><br><a href="certificate.html?id='+encodeURIComponent(x.id)+'" style="display:inline-block;margin-top:7px;padding:10px 14px;background:#681d80;color:white;border-radius:7px;text-decoration:none;font-weight:800">View / Download Official Certificate ↗</a></div>').join(''):'Ba ka da certificate tukuna. Ka kammala duk darussa 5 na course sannan ka nema.';
+ function updateCertificateChoice(){
+  const courseId=select.value,free=freeCertificateCourses.has(courseId);
+  document.getElementById("certificateFeeTag").textContent="ALL COURSES + CERTIFICATES FREE · NO PAYMENT REQUIRED";
+  button.textContent=courseId?"Get FREE Certificate →":"Choose a Completed Course";
+  status.textContent=courseId?"Course da certificate kyauta ne.":"Zaɓin course zai buɗe ne bayan an kammala darussa 5.";
+}
+select.addEventListener("change",updateCertificateChoice);updateCertificateChoice();
+button.addEventListener("click",async()=>{
+  const courseId=select.value;if(!courseId){status.textContent="Da farko zaɓi course ɗin da ka kammala.";return;}
+  button.disabled=true;
+  try{
+   if(freeCertificateCourses.has(courseId)){
+    status.textContent="Ana bayar da certificate kyauta…";
+    const {data,error}=await sb.functions.invoke("issue-free-certificate",{body:{course_id:courseId}});
+    if(error){let msg=error.message;if(error.context?.json){try{const x=await error.context.json();msg=x.error||x.message||msg}catch{}}throw new Error(msg);}
+    if(!data?.success||!data?.certificate_id)throw new Error(data?.error||"Ba a iya bayar da certificate ba.");
+    status.textContent="An bayar da certificate kyauta! Ana buɗe shi yanzu…";
+    location.href="certificate.html?id="+encodeURIComponent(data.certificate_id);return;
+   }
+   throw new Error("Ba a san wannan course ba. Ka sake zaɓa daga jerin courses.");
+  }catch(e){status.textContent=e.message||"An samu matsala.";button.disabled=false;}
+ });
+}
+</script>
+<footer class="foot"><div class="wrap">© <span id="year"></span> IMRAN COMPUTER SCIENCE INSTITUTE · Learn. Build. Innovate.</div></footer>
+<script type="module">
+import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
+const supabase=createClient("https://jswfiuxoftvhdjnwftzn.supabase.co","sb_publishable_uqXBnDpbrqEGb_QL3EMGzQ_dqMfRmeu");
+const courses=[
+["computer-fundamentals","💻","Computer Fundamentals","Computer basics, operating systems, files and internet skills."],
+["html-css","🌐","HTML & CSS","Build attractive, responsive websites."],
+["javascript","⚡","JavaScript","Programming logic and interactive websites."],
+["python-programming","🐍","Python Programming","Learn Python from the basics and build small projects."],
+["web-development","🧩","Web Development","Combine frontend and backend skills."],
+["database-backend","🗄️","Database & Backend","Store data and build systems that power websites."],
+["artificial-intelligence","🤖","Artificial Intelligence","Understand AI and use it responsibly."],
+["cybersecurity-basics","🛡️","Cybersecurity Basics","Protect data, accounts and devices online."],
+["software-engineering","⚙️","Software Engineering","Learn software design, testing and improvement."],
+["creating-applications","📱","Creating Applications — Ƙirƙirar Manhajoji","Koyi yadda ake ƙirƙirar manhajoji (applications) daga tushe."]
+];
+const {data:{session}}=await supabase.auth.getSession();
+if(!session){location.replace("login.html?next="+encodeURIComponent("/dashboard.html"))}
+else{
+ const meta=session.user.user_metadata||{};
+ let registeredName="";
+ try{
+  const {data:profile}=await supabase.from("profiles").select("full_name").eq("id",session.user.id).maybeSingle();
+  registeredName=profile?.full_name||"";
+ }catch{}
+ const displayName=(registeredName||meta.full_name||meta.name||"Student").trim();
+ document.getElementById("studentName").textContent=displayName.toLocaleUpperCase("en");
+ document.getElementById("studentName").style.display="inline-block";
+ document.getElementById("courses").innerHTML=courses.map(c=>{
+  const badge='<span style="display:inline-block;padding:5px 9px;border-radius:20px;background:#e8f8ef;color:#16703a;font-size:11px;font-weight:900">FREE COURSE · FREE CERTIFICATE</span>';
+  return '<article class="card"><div class="icon">'+c[1]+'</div><h3>'+c[2]+'</h3>'+badge+'<p>'+c[3]+'</p><a href="course.html?course='+encodeURIComponent(c[0])+'">Open Free Course →</a></article>';
+ }).join("");
+}
+document.getElementById("logout").addEventListener("click",async()=>{await supabase.auth.signOut();location.replace("login.html")});
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+  <script src="assets/global-ui.js?v=9" defer></script>
+
+<style id="ai-premium-color-fix">
+/* Strong, final AI panel theme overrides — intentionally placed after global styles */
+body #instituteAI.institute-ai{background:linear-gradient(135deg,#102a43 0%,#123e59 54%,#0f766e 100%)!important;border:1px solid #2b7180!important;color:#f8fbff!important;box-shadow:0 20px 48px rgba(8,35,55,.28)!important;padding:22px!important;border-radius:20px!important}
+body #instituteAI .institute-ai-head{border-bottom:1px solid rgba(219,245,255,.2)!important;padding-bottom:15px!important}
+body #instituteAI .institute-ai-kicker{color:#8de6d1!important}
+body #instituteAI .institute-ai-head h3{color:#fff!important}
+body #instituteAI .institute-ai-head p{color:#d4e8f1!important}
+body #instituteAI .ai-online{background:#d9fff0!important;color:#086b5d!important}
+body #instituteAI .ai-chat-log{background:rgba(5,24,42,.58)!important;border:1px solid rgba(187,225,239,.24)!important;border-radius:14px!important}
+body #instituteAI .ai-message-bot .ai-avatar{background:linear-gradient(135deg,#b9f2e3,#c9dcff)!important}
+body #instituteAI .ai-message-bot .ai-bubble{background:#f5fbff!important;border:1px solid #c8e2ee!important;color:#173b55!important;box-shadow:0 6px 18px rgba(0,0,0,.12)!important}
+body #instituteAI .ai-message-bot .ai-bubble strong{color:#087f78!important}
+body #instituteAI .ai-message-bot .ai-bubble p{color:#29465e!important}
+body #instituteAI .ai-message-user .ai-bubble{background:linear-gradient(135deg,#c8fff0,#dce8ff)!important;border:1px solid #a8e7dc!important;color:#103b50!important}
+body #instituteAI .ai-message-user .ai-bubble strong{color:#075f69!important}
+body #instituteAI .ai-message-user .ai-bubble p{color:#183b50!important}
+body #instituteAI .ai-chat-form textarea{background:#f8fcff!important;color:#173b55!important;border:1px solid #9fc9d7!important;border-radius:12px!important}
+body #instituteAI .ai-chat-form textarea::placeholder{color:#7892a5!important}
+body #instituteAI .ai-chat-form textarea:focus{border-color:#65e0c4!important;box-shadow:0 0 0 3px rgba(101,224,196,.2)!important}
+body #instituteAI .ai-chat-form button{background:linear-gradient(135deg,#13a58c,#2870d8)!important;color:#fff!important;border:1px solid rgba(255,255,255,.22)!important;border-radius:12px!important;box-shadow:0 8px 20px rgba(0,0,0,.2)!important}
+body #instituteAI .ai-chat-foot{color:#d4e8f1!important}
+body #instituteAI .ai-chat-foot button{color:#9fe8ff!important}
+@media(max-width:620px){body #instituteAI.institute-ai{padding:15px!important;border-radius:16px!important}}
+
+/* AI image creation panel */
+body #instituteAI .ai-image-maker{margin:18px 0 8px;padding:18px;background:linear-gradient(145deg,rgba(7,27,46,.9),rgba(15,76,89,.92));border:1px solid rgba(142,230,209,.35);border-radius:17px;color:#f7fbff}
+body #instituteAI .ai-image-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:15px}
+body #instituteAI .ai-image-head span{font-size:10px;letter-spacing:1.5px;font-weight:900;color:#8de6d1}
+body #instituteAI .ai-image-head h4{font-size:20px;color:#fff;margin:5px 0}
+body #instituteAI .ai-image-head p{font-size:13px;color:#d4e8f1;margin:0}
+body #instituteAI .ai-image-head b{font-size:10px;background:#d9fff0;color:#086b5d;border-radius:30px;padding:7px 10px;white-space:nowrap}
+body #instituteAI .ai-image-maker label{display:block;font-size:13px;font-weight:800;color:#e7f6ff;margin:10px 0 7px}
+body #instituteAI #aiImagePrompt{display:block;width:100%;box-sizing:border-box;min-height:88px;padding:13px;border:1px solid #9fc9d7;border-radius:12px;background:#f8fcff;color:#173b55;font:inherit;resize:vertical}
+body #instituteAI #aiImagePrompt::placeholder{color:#7892a5}
+body #instituteAI .ai-image-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px}
+body #instituteAI #aiImageStatus{font-size:12px;color:#d4e8f1;line-height:1.5}
+body #instituteAI #aiImageGenerate{min-height:46px;padding:11px 17px;border:0;border-radius:11px;background:linear-gradient(135deg,#13a58c,#2870d8);color:#fff;font-weight:900;cursor:pointer}
+body #instituteAI #aiImageGenerate:disabled{opacity:.65;cursor:wait}
+body #instituteAI .ai-image-result{margin-top:16px;padding:10px;background:rgba(2,18,32,.55);border:1px solid rgba(187,225,239,.2);border-radius:13px}
+body #instituteAI .ai-image-result img{display:block;width:100%;max-height:560px;object-fit:contain;border-radius:9px;background:#0b1e2d}
+body #instituteAI .ai-image-result a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;margin-top:10px;padding:0 16px;border-radius:10px;background:#d9fff0;color:#086b5d;text-decoration:none;font-weight:900}
+body #instituteAI .ai-image-maker>small{display:block;margin-top:12px;color:#c3dbe6;font-size:11px;line-height:1.5}
+@media(max-width:620px){body #instituteAI .ai-image-maker{padding:13px}body #instituteAI .ai-image-actions{align-items:stretch;flex-direction:column}body #instituteAI #aiImageGenerate{width:100%}}
+</style>
+
+</body></html>
